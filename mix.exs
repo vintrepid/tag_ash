@@ -30,7 +30,7 @@ defmodule TagAsh.MixProject do
 
   defp deps do
     [
-      {:ash_ri, github: "vintrepid/ash_ri", ref: "d187724af550c6c55ea285d64fcff8d07901237c"},
+      {:ash_ri, github: "vintrepid/ash_ri", ref: "cb6533e1ecd635e12732bcc27ccf1ab20b9c0e1f"},
       {:ash, ">= 3.37.2"},
       {:ash_postgres, ">= 2.15.2"},
       {:sourceror, ">= 1.13.0", only: [:dev, :test], runtime: false}
